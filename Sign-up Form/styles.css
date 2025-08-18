@@ -1,0 +1,60 @@
+:root {
+  --primary-color: white;
+  --secondary-color: #596d48;
+  --border-color: #e5e7eb;
+  --text-color: #000000ea;
+  --active-border-color: #2b2bffab;
+
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.design {
+  background-image: url("https://images.unsplash.com/photo-1585202900225-6d3ac20a6962?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: max(50vw, 400px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+img {
+  object-fit: contain;
+  height: 200px;
+  width: 200px;
+}
+
+.design p {
+  color: var(--primary-color);
+  text-align: center;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  background-color: rgba(15, 13, 13, 0.5);
+}
+
+.log-title {
+  font-family: "Norse", "san-serif";
+  font-weight: bold;
+  font-size: 5rem;
+}
+
+a {
+  color: var(--primary-color);
+  font-size: 1rem;
+}
+
+.content {
+  height: 100vh;
+  padding: 50px;
+}
